@@ -1,0 +1,205 @@
+:root {
+            --bg-color: #fcfcfc; /* كحلي داكن للخلفية */
+            --card-bg: #b0c9c2; /* كحلي أفتح للكروت */
+            --primary-color: #91817b; /* أزرق فاتح مميز */
+            --text-main: #144f1c; /* أبيض للخطوط الأساسية */
+            --text-muted: #2f7466; /* رمادي فاتح للخطوط الثانوية */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* تصميم الهيدر واللوجو */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: rgba(189, 207, 197, 0.761);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--primary-color);
+        }
+
+        /* قسم البداية (Hero Section) */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 8%;
+            min-height: 80vh;
+            gap: 40px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-content h2 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .hero-content p {
+            color: var(--text-muted);
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 380px;
+            height: 480px;
+            object-fit: cover;
+            border-radius: 30px;
+            border: 2px solid var(--primary-color);
+            box-shadow: 20px 20px 0px var(--primary-color);
+            transition: 0.5s;
+        }
+
+        .hero-img img:hover {
+            transform: scale(1.02);
+            box-shadow: 10px 10px 50px rgba(74, 222, 128, 0.3);
+        }
+
+
+        /* الأقسام (Sections) */
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--text-main);
+        }
+
+        .section-title span {
+            color: var(--primary-color);
+        }
+
+        section {
+            padding: 60px 8%;
+        }
+
+        /* قسم المعلومات والمهارات */
+        .info-skills-container {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .info-card, .skills-card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            flex: 1;
+            min-width: 300px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .info-card h3, .skills-card h3 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .info-list {
+            list-style: none;
+        }
+
+        .info-list li {
+            margin-bottom: 15px;
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .info-list strong {
+            color: var(--text-main);
+            display: inline-block;
+            width: 120px;
+        }
+
+        /* المهارات */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background-color: rgba(56, 189, 248, 0.1);
+            color: var(--primary-color);
+            border: 1px solid var(--primary-color);
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .skill-tag:hover {
+            background-color: var(--primary-color);
+            color: var(--bg-color);
+            transform: translateY(-3px);
+        }
+
+        /* الفوتر */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--card-bg);
+            color: var(--text-muted);
+            margin-top: 40px;
+        }
+
+        /* التجاوب مع شاشات الموبايل */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 40px;
+            }
+            .hero-content p {
+                margin: 0 auto 30px auto;
+            }
+            .info-list strong {
+                display: block;
+                width: 100%;
+                margin-bottom: 5px;
+            }
+        }
